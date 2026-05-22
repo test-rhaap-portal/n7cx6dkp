@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: n7cx6dkp
+  description: testing EE environment [SCM] n7cx6dkp
+  tags:
+    - execution-environment
+    - scm
+    - n7cx6dkp
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/managed-by-location: github.com?repo=n7cx6dkp&owner=test-rhaap-portal
+    ansible.io/scm-provider: github
+    backstage.io/source-template: template:default/ansible-execution-environment-builder-start-from-scratch
+spec:
+  type: execution-environment
+  owner: user:default/admin
+  lifecycle: production
